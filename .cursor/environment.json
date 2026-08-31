@@ -1,0 +1,11 @@
+{
+  "name": "AI Data Center Electricity Rates",
+  "install": "pip3 install --break-system-packages -r requirements.txt",
+  "terminals": [
+    {
+      "name": "markdown-preview",
+      "command": "python3 scripts/preview.py"
+    }
+  ],
+  "ports": [8000]
+}
